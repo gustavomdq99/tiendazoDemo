@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tiendazo Importador</title>
+  <meta name="description" content="Presentación de Tiendazo Importador, una herramienta de investigación y selección manual de productos.">
+  <style>
+    :root { color-scheme: light; --navy:#10233f; --blue:#1769aa; --gold:#ffc928; --ink:#1e293b; --muted:#64748b; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:Arial,Helvetica,sans-serif; color:var(--ink); background:#f4f7fb; line-height:1.6; }
+    header { background:linear-gradient(135deg,#10233f,#1769aa); color:white; padding:56px 20px 64px; text-align:center; }
+    .mark { display:inline-block; border:2px solid var(--gold); border-radius:18px; padding:8px 18px; color:var(--gold); font-weight:800; letter-spacing:.5px; }
+    h1 { font-size:clamp(2.2rem,6vw,3.6rem); margin:18px 0 8px; }
+    header p { max-width:720px; margin:0 auto; font-size:1.12rem; color:#e6eef8; }
+    main { max-width:980px; margin:-28px auto 48px; padding:0 18px; }
+    section { background:white; border-radius:16px; padding:26px; margin:18px 0; box-shadow:0 8px 28px #10233f12; }
+    h2 { color:var(--navy); margin-top:0; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; }
+    .item { background:#f5f8fc; border-radius:12px; padding:16px; }
+    .item strong { color:var(--blue); display:block; margin-bottom:5px; }
+    .notice { border-left:4px solid var(--gold); padding:12px 16px; background:#fff9e6; border-radius:8px; }
+    footer { text-align:center; color:var(--muted); padding:10px 20px 36px; font-size:.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="mark">TIENDAZO MDQ</div>
+    <h1>Tiendazo Importador</h1>
+    <p>Herramienta de investigación para encontrar, comparar y evaluar productos disponibles en Mercado Libre Argentina antes de incorporarlos a nuestro catálogo.</p>
+  </header>
+  <main>
+    <section>
+      <h2>¿Qué hace la aplicación?</h2>
+      <p>Tiendazo Importador ayuda a realizar búsquedas y análisis de productos para apoyar decisiones comerciales. La herramienta está pensada para uso interno y mantiene la aprobación final en manos de una persona.</p>
+      <div class="grid">
+        <div class="item"><strong>Búsqueda de productos</strong>Consulta productos y publicaciones disponibles, de acuerdo con las capacidades y permisos habilitados por la API.</div>
+        <div class="item"><strong>Comparación</strong>Organiza información disponible, como precios, vendedores, enlaces y características de los productos.</div>
+        <div class="item"><strong>Filtros configurables</strong>Permite definir criterios de búsqueda, como rangos de precios y categorías.</div>
+        <div class="item"><strong>Evaluación de calidad</strong>Cuando la fuente lo permite, muestra valoraciones y cantidad de opiniones sin inventar ni modificar esos datos.</div>
+      </div>
+    </section>
+    <section>
+      <h2>Selección manual y control</h2>
+      <p>Los resultados son candidatos para revisión. Una persona evalúa cada producto y decide si corresponde incorporarlo al catálogo de Tiendazo.</p>
+      <div class="notice"><strong>Importante:</strong> la aplicación no realiza compras, no publica productos y no modifica publicaciones de terceros automáticamente.</div>
+    </section>
+    <section>
+      <h2>Uso de la información</h2>
+      <p>La aplicación utiliza los datos únicamente para tareas de consulta, comparación y evaluación interna, respetando los permisos, límites y condiciones de uso de las interfaces de programación disponibles.</p>
+      <p>Tiendazo es un proyecto independiente y no afirma ser un producto oficial ni estar patrocinado por Mercado Libre.</p>
+    </section>
+  </main>
+  <footer>Tiendazo MDQ · Presentación de Tiendazo Importador</footer>
+</body>
+</html>
